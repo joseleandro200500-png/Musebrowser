@@ -1,0 +1,8 @@
+[package]
+name = "muse-browser-core"
+version = "1.16.1"
+edition = "2021"
+
+[dependencies]
+base64 = "0.23"
+sha2 = "0.11"
